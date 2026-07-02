@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure--&=5+3yv9!31j5rdwz_+ig$w-g=*+!#r=r#jrq*nk8128h7e#z
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['localhos','127.0.0.1','0.0.0.0',]
 
 
 # Application definition
@@ -79,17 +79,24 @@ ASGI_APPLICATION = 'tobacco_floor_management.asgi.application'
 
 # Database
 # https://docs.djangoproject.com/en/4.2/ref/settings/#databases
-
 DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
+    }
+}
+
+'''ATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': config('DATABASE_NAME', default='tobacco'),
         'USER': config('DATABASE_USER', default='auction'),
         'PASSWORD': config('DATABASE_PASSWORD', default='secret'),
-        'HOST': config('DATABASE_HOST', default='db'),
+        'HOST': config('DATABASE_HOST', default='localhost'),
         'PORT': config('DATABASE_PORT', default='5432'),
     }
 }
+'''
 
 CHANNEL_LAYERS = {
     'default': {
