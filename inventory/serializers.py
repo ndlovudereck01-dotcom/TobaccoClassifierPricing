@@ -21,3 +21,10 @@ class BaleMovementSerializer(serializers.ModelSerializer):
     class Meta:
         model = BaleMovement
         fields = '__all__'
+
+class AuctionTransactionSerializer(serializers.ModelSerializer):
+    bale_id = serializers.CharField(source='bale.bale_id', read_only=True)
+
+    class Meta:
+        model = AuctionTransaction
+        fields = ['id', 'bale', 'bale_id', 'buyer', 'lot_number', 'price', 'sold_at']

@@ -1,0 +1,40 @@
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.live-badge {
+    animation: pulse 2s infinite;
+}
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+.zone-card {
+    min-width: 180px;
+    transition: transform 0.2s;
+}
+.zone-card:hover {
+    transform: translateY(-3px);
+}
+.zone-count {
+    font-size: 3rem;
+    font-weight: 700;
+}
+.confidence-low {
+    color: #dc3545;
+    font-weight: bold;
+}
+.confidence-mid {
+    color: #fd7e14;
+}
+.confidence-high {
+    color: #198754;
+}
+.table-responsive::-webkit-scrollbar {
+    width: 6px;
+}
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 3px;
+}

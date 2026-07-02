@@ -2,7 +2,11 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 from rest_framework import generics
 from .models import Bale, AuctionTransaction, Zone, BaleMovement
-from .serializers import BaleSerializer, ZoneSerializer, BaleMovementSerializer
+from .serializers import BaleSerializer, ZoneSerializer, BaleMovementSerializer, AuctionTransactionSerializer
+from django.shortcuts import render
+
+def dashboard(request):
+    return render(request, 'dashboard.html')
 
 @api_view(['POST'])
 def auction_sale(request):
@@ -40,3 +44,7 @@ class BaleListView(generics.ListAPIView):
 class BaleMovementListView(generics.ListAPIView):
     queryset = BaleMovement.objects.all().order_by('-detected_at')
     serializer_class = BaleMovementSerializer
+
+class AuctionTransactionListView(generics.ListAPIView):
+    queryset = AuctionTransaction.objects.all().order_by('-sold_at')[:50]
+    serializer_class = AuctionTransactionSerializer
