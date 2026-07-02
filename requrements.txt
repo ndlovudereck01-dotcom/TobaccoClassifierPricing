@@ -1,0 +1,14 @@
+Django
+djangorestframework
+channels
+channels-redis
+daphne
+psycopg2-binary
+redis
+celery
+opencv-python-headless
+easyocr
+ultralytics
+deep-sort-realtime
+numpy
+python-decouple
