@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tobacco Inventory Dashboard</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        .zone { font-size: 24px; margin: 10px 0; }
+        .count { font-weight: bold; color: #2c3e50; }
+    </style>
+</head>
+<body>
+    <h1>Real‑time Zone Inventory</h1>
+    <div id="zones-container">
+        <div class="zone">Auction Floor: <span id="count-Auction Floor" class="count">0</span></div>
+        <div class="zone">Warehouse A: <span id="count-Warehouse A" class="count">0</span></div>
+        <div class="zone">Warehouse B: <span id="count-Warehouse B" class="count">0</span></div>
+        <div class="zone">Loading Dock: <span id="count-Loading Dock" class="count">0</span></div>
+    </div>
+
+    <script src="/static/dashboard.js"></script>
+</body>
+</html>
