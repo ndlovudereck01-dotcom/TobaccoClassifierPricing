@@ -1,6 +1,6 @@
 # Environment variables
-.env
-.env.*
+##.env
+##.env.*
 
 # Python
 __pycache__/
@@ -18,7 +18,7 @@ env/
 *.log
 *.pot
 *.pyc
-db.sqlite3
+##db.sqlite3
 #media/
 #staticfiles/
 
@@ -34,5 +34,5 @@ Thumbs.db
 .idea/
 
 # imp file
-docker-compose.yml
-Dockerfile
+##docker-compose.yml
+##Dockerfile
