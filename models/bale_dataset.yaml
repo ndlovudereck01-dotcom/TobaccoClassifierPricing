@@ -1,0 +1,5 @@
+train: /home/karoi-scale/projects/tobacco_floor_management/tobacco_floor_management/datasets/bale_dataset/images/train
+val:   /home/karoi-scale/projects/tobacco_floor_management/tobacco_floor_management/datasets/bale_dataset/images/val
+
+nc: 1   # number of classes (bale only)
+names: ['bale']
